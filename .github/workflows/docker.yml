@@ -1,0 +1,10 @@
+name: docker-check
+on: push
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t voiceaudit:1.0.0 .
+      - run: docker run --rm --network none voiceaudit:1.0.0

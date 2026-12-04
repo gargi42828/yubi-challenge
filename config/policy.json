@@ -1,0 +1,6 @@
+{
+  "call_window_start": "08:00",
+  "call_window_end": "19:00",
+  "max_waiver_pct": 10,
+  "disclosure_within_agent_turns": 2
+}
